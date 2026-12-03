@@ -6,6 +6,13 @@
 
 PythonDottedLakesideSeasonsTerminal is the terminal version of the dotted lakeside. A big tree stands on the left with a branch arching across to the right, hanging strands sway under it, and a rope swing moves over a teal lake that sparkles in the sun. Every terminal cell is one dot. It is a single Python file with no dependencies, for anyone who wants a calm, living picture in a terminal window.
 
+## Screenshots
+
+![PythonDottedLakesideSeasonsTerminal screenshot 1](screenshots/screenshot-1.jpg)
+![PythonDottedLakesideSeasonsTerminal screenshot 2](screenshots/screenshot-2.jpg)
+![PythonDottedLakesideSeasonsTerminal screenshot 3](screenshots/screenshot-3.jpg)
+![PythonDottedLakesideSeasonsTerminal screenshot 4](screenshots/screenshot-4.jpg)
+
 ## Overview
 
 `lakeside.py` paints the same scene as the three.js page with the same maths (hash, value noise, fbm, Bézier curves and layers), one dot per terminal cell, in 24-bit colour. The same 24-second season timeline drives it: green summer, orange autumn with falling leaves, bare winter with snowfall and a snowy bank, and a spring melt where the leaves grow back. Everything that does not move is worked out once per terminal size; each frame only mixes the season colours and adds the ripples, sparkles, the swing, the strands and the falling leaves and snow.
