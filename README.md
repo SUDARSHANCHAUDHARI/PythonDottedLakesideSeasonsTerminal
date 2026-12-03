@@ -1,10 +1,10 @@
-# DottedLakesideSeasonsTerminal
+# PythonDottedLakesideSeasonsTerminal
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3](https://img.shields.io/badge/python-3-blue) ![Terminal](https://img.shields.io/badge/platform-terminal-lightgrey)
 
 > A lakeside drawn in truecolor dots that loops through summer, autumn, winter and spring, right in your terminal.
 
-DottedLakesideSeasons is the terminal version of the dotted lakeside. A big tree stands on the left with a branch arching across to the right, hanging strands sway under it, and a rope swing moves over a teal lake that sparkles in the sun. Every terminal cell is one dot. It is a single Python file with no dependencies, for anyone who wants a calm, living picture in a terminal window.
+PythonDottedLakesideSeasonsTerminal is the terminal version of the dotted lakeside. A big tree stands on the left with a branch arching across to the right, hanging strands sway under it, and a rope swing moves over a teal lake that sparkles in the sun. Every terminal cell is one dot. It is a single Python file with no dependencies, for anyone who wants a calm, living picture in a terminal window.
 
 ## Overview
 
@@ -24,8 +24,8 @@ DottedLakesideSeasons is the terminal version of the dotted lakeside. A big tree
 ## Usage
 
 ```sh
-git clone https://github.com/SUDARSHANCHAUDHARI/DottedLakesideSeasonsTerminal.git
-cd DottedLakesideSeasonsTerminal
+git clone https://github.com/SUDARSHANCHAUDHARI/PythonDottedLakesideSeasonsTerminal.git
+cd PythonDottedLakesideSeasonsTerminal
 python3 lakeside.py
 ```
 

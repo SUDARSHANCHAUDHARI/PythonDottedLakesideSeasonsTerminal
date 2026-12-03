@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lakeside seasons for the terminal: a dotted, truecolor port of ThreeJS/DottedLakesideSeasons/index.html (no dependencies).
+"""Lakeside seasons for the terminal: a dotted, truecolor port of ThreeJS/ThreeJSDottedLakesideSeasons/index.html (no dependencies).
 
 Run:       python3 lakeside.py
 Snapshot:  python3 lakeside.py --at 9     (one plain-text frame at t = 9 s, then exit)
