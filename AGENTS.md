@@ -1,8 +1,8 @@
-# DottedLakesideSeasonsTerminal Repository Instructions
+# PythonDottedLakesideSeasonsTerminal Repository Instructions
 
 ## Scope
 
-DottedLakesideSeasons is a single Python 3 file, `lakeside.py`, that draws the dotted lakeside in a terminal. It uses the standard library only (`termios` and `tty` when they exist) and has no build step. Do not add third-party packages, a `requirements.txt`, a package layout, a curses dependency or analytics unless the project owner explicitly asks.
+PythonDottedLakesideSeasonsTerminal is a single Python 3 file, `lakeside.py`, that draws the dotted lakeside in a terminal. It uses the standard library only (`termios` and `tty` when they exist) and has no build step. Do not add third-party packages, a `requirements.txt`, a package layout, a curses dependency or analytics unless the project owner explicitly asks.
 
 ## Behavior contracts
 
