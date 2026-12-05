@@ -1,5 +1,7 @@
 # PythonDottedLakesideSeasonsTerminal
 
+**Web version:** https://lakeside.sudarshantechlabs.com
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3](https://img.shields.io/badge/python-3-blue) ![Terminal](https://img.shields.io/badge/platform-terminal-lightgrey)
 
 > A lakeside drawn in truecolor dots that loops through summer, autumn, winter and spring, right in your terminal.
